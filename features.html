@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features | Space Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        .card { 
+            background: var(--card-bg); border: 1px solid var(--card-border); padding: 2.5rem 2rem; border-radius: 12px; backdrop-filter: blur(10px); text-align: left; transition: 0.3s ease;
+        }
+        .card:hover { transform: translateY(-8px); border-color: var(--primary); }
+        .card-icon { font-size: 2rem; margin-bottom: 1rem; display: block; }
+        .card h3 { margin-bottom: 0.5rem; }
+        .card p { color: var(--text-muted); font-size: 0.95rem; line-height: 1.5; }
+    </style>
+</head>
+<body>
+    <div class="bg-gradient-wrapper"></div>
+    <div class="glow-circle circle-1"></div>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">⚡ Studio.io</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="features.html" class="active">Features</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1 class="page-title">Engine Features</h1>
+        <p class="page-subtitle">Fully isolated design modules built to structure responsive elements flawlessly.</p>
+        
+        <div class="grid">
+            <div class="card">
+                <span class="card-icon">🌀</span>
+                <h3>Async Gradients</h3>
+                <p>Smooth background blending layers shift asynchronously to reduce processor strain.</p>
+            </div>
+            <div class="card">
+                <span class="card-icon">💎</span>
+                <h3>Glassmorphism</h3>
+                <p>Real-time system backing blur layers filtering standard elements cleanly.</p>
+            </div>
+            <div class="card">
+                <span class="card-icon">🚀</span>
+                <h3>Global Routing</h3>
+                <p>Static multi-page files interlinking structure natively for high performance speed.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
